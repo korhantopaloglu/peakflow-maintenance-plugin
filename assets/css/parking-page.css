@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.pf-body {
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--pf-text);
+    background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(34, 211, 238, 0.2), transparent),
+        radial-gradient(900px 500px at 90% 120%, rgba(56, 189, 248, 0.14), transparent),
+        var(--pf-bg);
+}
+
+.pf-wrap {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.pf-card {
+    width: 100%;
+    max-width: 720px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: rgba(2, 6, 23, 0.35);
+    border-radius: 20px;
+    padding: 36px;
+    text-align: center;
+    backdrop-filter: blur(8px);
+}
+
+.pf-pill {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    background: rgba(34, 211, 238, 0.14);
+    color: var(--pf-accent);
+    border: 1px solid rgba(34, 211, 238, 0.35);
+}
+
+.pf-logo {
+    display: block;
+    max-width: 160px;
+    max-height: 64px;
+    margin: 24px auto 12px;
+}
+
+.pf-title {
+    margin: 8px 0 12px;
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.1;
+}
+
+.pf-description {
+    margin: 0 auto;
+    max-width: 640px;
+    font-size: 18px;
+    line-height: 1.6;
+    opacity: 0.92;
+}
+
+.pf-btn {
+    display: inline-flex;
+    margin-top: 28px;
+    border-radius: 10px;
+    background: var(--pf-accent);
+    color: #001018;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 12px 18px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    box-shadow: 0 10px 24px rgba(34, 211, 238, 0.25);
+}
+
+.pf-btn:hover {
+    transform: translateY(-1px);
+}
+
+@media (max-width: 640px) {
+    .pf-card {
+        padding: 24px;
+    }
+
+    .pf-description {
+        font-size: 16px;
+    }
+}
